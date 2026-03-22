@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+  --color-brand-yellow: #f3c623;
+  --color-brand-red: #8b0000;
+  --color-brand-red-dark: #660000;
+  --color-brand-white: #ffffff;
+  --color-brand-off-white: #f9f9f9;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-white text-brand-red font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 10px 30px -10px rgba(139, 0, 0, 0.1);
+  }
+}
